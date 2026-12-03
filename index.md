@@ -5,6 +5,4 @@ title: Home
 
 ## About me
 
-[A sentence or two about what you study and what you like working on.] [One more
-sentence about what you are looking for: an internship, a research group, a team
-to build things with.]
+I am a Mechanical Engineering student pursuing a minor in Marine Biology, hoping to address problems in marine science and coastal infrastructure. I'm interested in applications from filtration to underwater robotics to cables, and so any opportunity to explore them is welcome! Always looking for internships in related fields.
