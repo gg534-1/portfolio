@@ -22,6 +22,32 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400..700&family=Merriweather:opsz,wght@18..144,400..700&display=swap">
   <link rel="stylesheet" href="{{ "/assets/css/main.css" | relative_url }}">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+<!-- This code is from Claude to run the latex that I wrote to make it actually render :(-->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"></script>
+  <script>
+  document.addEventListener("DOMContentLoaded", function () {
+    // Math that Jekyll already recognized ($$...$$ in your file)
+    document.querySelectorAll('script[type^="math/tex"]').forEach(function (el) {
+      var display = el.type.indexOf("mode=display") !== -1;
+      var box = document.createElement(display ? "div" : "span");
+      katex.render(el.textContent, box, {displayMode: display, throwOnError: false});
+      el.parentNode.replaceChild(box, el);
+    });
+    // Anything left over written with dollar signs or \( \)
+    renderMathInElement(document.body, {
+      throwOnError: false,
+      delimiters: [
+       {left: "$$", right: "$$", display: true},
+        {left: "\\[", right: "\\]", display: true},
+        {left: "\\(", right: "\\)", display: false},
+        {left: "$", right: "$", display: false}
+      ]
+    });
+  });
+  </script>
 </head>
 
 <body>
