@@ -86,7 +86,7 @@ For this analysis, I chose to simplify it and make all members out of the same m
 
 $$w_1=gA_{\perp}L_{short}\rho\text{ and }w_2=gA_{\perp}L_{long}\rho$$
 
-$$w_1=\sqrt{2}w_2$$
+$$w_1\sqrt{2}=w_2$$
 
 ![FBD Calculation]({{ "/assets/images/FBDs.jpg" | relative_url }}){: .inline-image-c style="width: 800px"}
 
