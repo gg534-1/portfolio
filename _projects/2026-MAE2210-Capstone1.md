@@ -7,7 +7,7 @@ image: /assets/images/air-conditioning.jpg
 imagealt: placeholder
 ---
 
-Problem statement:
+## Problem statement:
 
 An automobile's air conditioning system needs to be redesigned with a new working fluid (R-134a to R-1234yf), and the changes need to be documented before addressing hardware. The new air conditioning system must remove heat at the same rate ($$\dot{Q}_{removed,134}=\dot{Q}_{removed,yf}=6.5\text{kW}$$) as the old system and use the same evaporator temperature ($$T_{e,134}=T_{e,yf}=5^\circ\text{C}$$).
 
